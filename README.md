@@ -138,7 +138,7 @@ versions. `COVERAGE_VARIANT=guide_int64` shows the int64 arithmetic instead.
 
 <!-- coverage:begin -->
 
-libsecp `e3e7d5c6ea5e`: 93.81% of lines, 76.03% of branches, 94.81% of functions.
+libsecp `813a75ea98aa`: 93.81% of lines, 76.03% of branches, 94.81% of functions.
 
 Mutation score: 70 of 70 mutants killed, 0 masked, 0 missed.
 
